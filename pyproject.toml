@@ -44,9 +44,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/example/mlx-cpt-plus"
-Documentation = "https://github.com/example/mlx-cpt-plus#readme"
-Repository = "https://github.com/example/mlx-cpt-plus"
+Homepage = "https://github.com/aalzehla/mlx-cpt-plus"
+Documentation = "https://github.com/aalzehla/mlx-cpt-plus#readme"
+Repository = "https://github.com/aalzehla/mlx-cpt-plus"
 
 [tool.setuptools.packages.find]
 where = ["."]
